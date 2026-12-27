@@ -28,4 +28,29 @@ Not available on winget or scoop:
 - [ ] [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)
 - [ ] [Protokol](https://hexler.net/protokol)
 
-## Linux TK
+## Linux (NixOS)
+`Linux/nixos-config` is my NixOS flake (niri + Noctalia, on a Framework 13 AMD). `Linux/dotfiles` has app settings that aren't managed by Nix.
+
+On a fresh NixOS install, from the root of this repo:
+
+1. Copy the config to `~/nixos-config`. It has to live there, because some modules link to that path.
+   ```
+   cp -r Linux/nixos-config ~/nixos-config
+   ```
+2. Replace the hardware config with one for the new machine (disk IDs are different on every install):
+   ```
+   nixos-generate-config --show-hardware-config > ~/nixos-config/modules/hosts/framework/_hardware-configuration.nix
+   ```
+3. If the username isn't `andrewcotter`, update it throughout `~/nixos-config`.
+4. Build it, then reboot:
+   ```
+   sudo nixos-rebuild switch --flake ~/nixos-config#framework --option experimental-features "nix-command flakes"
+   ```
+5. Restore the app settings while Noctalia isn't running, for example from a GNOME session:
+   ```
+   mkdir -p ~/.local/state/noctalia ~/.config/alacritty
+   cp Linux/dotfiles/noctalia/settings.toml ~/.local/state/noctalia/
+   cp Linux/dotfiles/alacritty/alacritty.toml ~/.config/alacritty/
+   ```
+
+Wallpapers aren't included. Noctalia looks for them in `~/Pictures/wallpaper`.
