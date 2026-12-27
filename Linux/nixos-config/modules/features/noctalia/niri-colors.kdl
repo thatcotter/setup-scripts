@@ -1,0 +1,9 @@
+// Noctalia template: rendered to ~/.config/niri/colors.kdl from the wallpaper palette.
+// After editing, run: noctalia msg templates-apply
+layout {
+    focus-ring {
+        // active-gradient from="{{colors.primary.default.hex}}" to="{{colors.tertiary.default.hex}}" angle=45
+        active-gradient from="{{colors.primary_fixed.default.hex}}" to="{{colors.primary.default.hex}}" angle=180
+        inactive-gradient from="{{colors.surface_variant.default.hex}}" to="{{colors.outline.default.hex}}" angle=45 relative-to="workspace-view"
+    }
+}
