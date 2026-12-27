@@ -1,0 +1,27 @@
+{
+  flake.nixosModules.theme = { pkgs, ... }: {
+    fonts.packages = [ pkgs.open-sans ];
+    fonts.fontconfig.defaultFonts.sansSerif = [ "Open Sans" ];
+
+    home-manager.users.andrewcotter = {
+      home.pointerCursor = {
+        name = "Oxygen_Blue";
+        package = pkgs.kdePackages.oxygen;
+        size = 24;
+        gtk.enable = true;
+      };
+
+      gtk = {
+        enable = true;
+        iconTheme = {
+          name = "oxygen";
+          package = pkgs.kdePackages.oxygen-icons;
+        };
+        font = {
+          name = "Open Sans";
+          size = 11;
+        };
+      };
+    };
+  };
+}
