@@ -17,12 +17,17 @@
       self.nixosModules.homeManager
       self.nixosModules.niri
       self.nixosModules.noctalia
+      self.nixosModules.vicinae
       self.nixosModules.steam
       self.nixosModules.claudeCode
       self.nixosModules.nixLd
       self.nixosModules.tailscale
       self.nixosModules.theme
       self.nixosModules.apps
+      self.nixosModules.appsPersonal
+      self.nixosModules.shellTools
+      self.nixosModules.docker
+      self.nixosModules.localAi
     ];
   };
 }

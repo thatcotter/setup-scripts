@@ -1,6 +1,10 @@
 {
   flake.nixosModules.theme = { pkgs, ... }: {
-    fonts.packages = [ pkgs.open-sans ];
+    fonts.packages = with pkgs; [
+      open-sans
+      nerd-fonts.fira-code
+      nerd-fonts.anonymice
+    ];
     fonts.fontconfig.defaultFonts.sansSerif = [ "Open Sans" ];
 
     home-manager.users.andrewcotter = {
