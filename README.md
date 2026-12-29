@@ -48,9 +48,15 @@ On a fresh NixOS install, from the root of this repo:
    ```
 5. Restore the app settings while Noctalia isn't running, for example from a GNOME session:
    ```
-   mkdir -p ~/.local/state/noctalia ~/.config/alacritty
+   mkdir -p ~/.local/state/noctalia ~/.config/alacritty ~/.config/vicinae
    cp Linux/dotfiles/noctalia/settings.toml ~/.local/state/noctalia/
    cp Linux/dotfiles/alacritty/alacritty.toml ~/.config/alacritty/
+   cp Linux/dotfiles/vicinae/settings.json ~/.config/vicinae/
+   ```
+
+6. Install the Rust compiler:
+   ```
+   rustup default stable
    ```
 
 Wallpapers aren't included. Noctalia looks for them in `~/Pictures/wallpaper`.
