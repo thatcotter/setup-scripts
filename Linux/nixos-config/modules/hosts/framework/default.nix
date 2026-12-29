@@ -26,6 +26,7 @@
       self.nixosModules.apps
       self.nixosModules.appsPersonal
       self.nixosModules.shellTools
+      self.nixosModules.backupConfig
       self.nixosModules.docker
       self.nixosModules.localAi
     ];
