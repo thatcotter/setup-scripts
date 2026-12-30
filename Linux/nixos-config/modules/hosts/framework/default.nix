@@ -18,6 +18,7 @@
       self.nixosModules.niri
       self.nixosModules.noctalia
       self.nixosModules.vicinae
+      self.nixosModules.luciole
       self.nixosModules.steam
       self.nixosModules.claudeCode
       self.nixosModules.nixLd

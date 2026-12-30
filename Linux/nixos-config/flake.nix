@@ -17,6 +17,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     claude-code.url = "github:sadjow/claude-code-nix";
+    # Uses its own nixpkgs: it needs newer Wayland packages than 26.05 has.
+    luciole.url = "github:noctalia-dev/luciole/v1.3.0";
   };
 
   outputs = inputs:

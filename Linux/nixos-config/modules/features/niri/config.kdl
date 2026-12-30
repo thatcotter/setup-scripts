@@ -370,6 +370,13 @@ window-rule {
     background-effect { blur true; }
 }
 
+// Luciole file manager: transparency is set in modules/features/luciole.nix.
+window-rule {
+    match app-id=r#"^dev\.noctalia\.luciole$"#
+    draw-border-with-background false
+    background-effect { blur true; }
+}
+
 window-rule {
     match is-floating=true
     background-effect { xray false; }
@@ -667,7 +674,9 @@ binds {
 }
 
 cursor {
-    xcursor-theme "Oxygen_Blue"
+    // xcursor-theme "Oxygen_Blue"
+    // xcursor-theme "Bibata_ghost"
+    xcursor-theme "volantes_light_cursors"
     xcursor-size 24
 }
 

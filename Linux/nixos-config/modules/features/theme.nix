@@ -9,8 +9,12 @@
 
     home-manager.users.andrewcotter = {
       home.pointerCursor = {
-        name = "Oxygen_Blue";
-        package = pkgs.kdePackages.oxygen;
+        # name = "Oxygen_Blue";
+        # package = pkgs.kdePackages.oxygen;
+        # name = "Bibata_Ghost";
+        # package = pkgs.bibata-cursors-translucent;
+        name = "volantes_light_cursors";
+        package = pkgs.volantes-cursors;
         size = 24;
         gtk.enable = true;
       };
